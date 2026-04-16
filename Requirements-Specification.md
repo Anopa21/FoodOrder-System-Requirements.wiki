@@ -16,6 +16,7 @@ FR07: The system shall allow admin to manage restaurant listings
 • Functional Requirements (FR)
 - FR01: The system shall allow users to create an account and log in
 - FROZ: The system shall display a list of restaurants
+[[System Overview]]
 - FRO3: The system shall allow users to view menus
 - FR04: The system shall allow users to add items to cart
 FR05: The system shall allow users to place orders
